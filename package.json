@@ -1,0 +1,12 @@
+{
+  "name": "insightflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "InsightFlow — AI Business Intelligence & Analytics SaaS",
+  "scripts": {
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "seed": "npm run seed --prefix backend",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend"
+  }
+}

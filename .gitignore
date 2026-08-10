@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Builds
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Secrets / local env
+.env
+.env.local
+.env.*.local
+
+# Uploads & logs
+uploads/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Test / coverage
+coverage/
+
+# Local media / LinkedIn assets (keep outside repo)
+demo-assets/
+*.mp4
