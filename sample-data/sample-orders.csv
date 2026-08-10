@@ -1,0 +1,11 @@
+orderNumber,customer,total,cost,status,channel,paymentMethod,orderDate,product,quantity
+IF-DEMO-9001,Acme Retail Co,1299,480,delivered,web,card,2026-07-02,Insight Pro Annual,1
+IF-DEMO-9002,Brightleaf Co,548,160,delivered,mobile,paypal,2026-07-05,Data Connector Pack,1
+IF-DEMO-9003,Summit Analytics,2500,900,delivered,web,bank,2026-07-08,White-glove Onboarding,1
+IF-DEMO-9004,Nova Commerce,398,120,shipped,marketplace,card,2026-07-12,AI Credits 10K,2
+IF-DEMO-9005,Pulse Health,9999,800,delivered,web,card,2026-07-18,Insight Enterprise,1
+IF-DEMO-9006,Oak & Steel,225,30,processing,retail,cash,2026-07-22,Team Seats (5-pack),1
+IF-DEMO-9007,Atlas Freight,1800,700,delivered,web,card,2026-07-28,Quarterly Strategy Review,1
+IF-DEMO-9008,Lumen Foods,149,25,cancelled,mobile,card,2026-08-01,API Access Tier,1
+IF-DEMO-9009,Vertex Systems,4500,1600,delivered,web,bank,2026-08-03,Custom Dashboard Build,1
+IF-DEMO-9010,Horizon Media,799,220,delivered,marketplace,paypal,2026-08-05,AI Credits 50K,1
